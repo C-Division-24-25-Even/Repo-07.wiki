@@ -8,4 +8,4 @@ Sl No. | Name | Roll No. |USN | Email-ID
 --|--|--|--|--|
 04|Jyoti Nayak|312|01FE24BCS165|01fe24bcs165@kletech.ac.in
 --|--|--|--|--|
-05|Sneha Vijapur|314|01FE24BCS67|01fe24bcs159@kletech.ac.in
+05|Sneha Vijapur|314|01FE24BCS167|01fe24bcs159@kletech.ac.in
