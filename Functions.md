@@ -23,6 +23,7 @@ Activity - 3 : Morphological Chart
 --
 
 |                                                     |                                            Concept Design                                       |
+|-----------------------------------------------------|-------------------------------------------------------------------------------------------------|
 | Serial No. | Subfunctions                           | Concept 1 - KN                          | Concept 2 - SH                            | Concept 3 - KK                            | Concept 4 - JN                                | Concept 5 - SV                        |
 |------------|----------------------------------------|-----------------------------------------|-------------------------------------------|-------------------------------------------|-----------------------------------------------|--------------------------------------|
 | 1          | Detect the presence of boxes using sensors | Using Infrared Sensors                  | Ultrasonic Sensors detect boxes           | Using Infrared Sensors                    | Proximity Sensors can be used to sense the boxes | Using Infrared Sensors              |
