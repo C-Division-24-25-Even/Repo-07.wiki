@@ -17,5 +17,5 @@ Activity - 3 : Morphological Chart
 --
 ![Screenshot 2025-04-27 193517](https://github.com/user-attachments/assets/e5b4b0d3-e790-4448-9460-9bf19050dfa0)
 
-![]("C:\Users\kedar\OneDrive\Pictures\Screenshots\Screenshot 2025-04-27 193517.png")
+
 
