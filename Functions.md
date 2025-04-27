@@ -17,7 +17,7 @@ Activity - 3 : Morphological Chart
 --
 ![Screenshot 2025-04-27 193517](https://github.com/user-attachments/assets/e5b4b0d3-e790-4448-9460-9bf19050dfa0)
 
-Activity - 4:
+
 --
 
 
@@ -30,3 +30,6 @@ Activity - 4:
 | 5          | Power Supply                            | DC Power Supply                         | DC Power Supply                            | AC Power Supply                            | DC Power Supply                                 | Solar Energy can be used            |
 | 6          | Indications                             | Emergency Stop Button                   | Alarm for malfunction                      | Incorporate Sensors                        | Alarm for malfunction                           | Emergency Stop Button                |
 
+Activity - 2 : Function Tree
+--
+![]("C:\Users\kedar\OneDrive\Pictures\Screenshots\Screenshot (163).png")
