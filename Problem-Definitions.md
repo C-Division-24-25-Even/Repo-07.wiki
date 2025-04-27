@@ -19,7 +19,7 @@
 17 | Should the boxes transfer machine handle empty boxes? | Yes, it is required to handle empty boxes. | Yes | - | -
 
 Problem Definitions:
-
+--
 
 Problem Definition 1.1: The objective is to design and develop a box transfer machine that is capable of transferring boxes, such that the boxes should be transferred within a short interval of time. The system must be durable, with an expected long-lifespan, and require minimal maintenance throughout its operational life. The machine should be capable of transferring boxes over the given distance. It should be able to handle empty boxes with required care. The machine should operate efficiently on AC power supply ensuring reliable performance without frequent interruptions. The design must focus on efficiency, longetivity and adaptability to meet the necessary operational requirements.
 
