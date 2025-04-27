@@ -13,17 +13,17 @@ Activity - 3 : Interaction Details:
 --
 | **Machine Initiating Unit** | **Box Handling Unit** | **Indication Unit** |
 |-----------------------------|-----------------------|---------------------|
-| **Spatial**                 | TRUE                  |                     |
+| **Spatial**                 | TRUE                  |         -            |
 | **Data**                    | TRUE                  | TRUE                |
-| **Material**                |                       |                     |
+| **Material**                |       -                |        -             |
 |                             |                       |                     |
 | **Box Handling Unit**       | **Machine Initiating Unit** | **Indication Unit** |
-| **Spatial**                 | TRUE                  |                     |
+| **Spatial**                 | TRUE                  |    -                 |
 | **Data**                    | TRUE                  | TRUE                |
-| **Material**                |                       |                     |
+| **Material**                |        -               |  -                   |
 |                             |                       |                     |
 | **Indication Unit**         | **Machine Initiating Unit** | **Box Handling Unit** |
-| **Spatial**                 |                       |                     |
+| **Spatial**                 |             -          |    -                 |
 | **Data**                    | TRUE                  | TRUE                |
-| **Material**                |                       |                     |
+| **Material**                |           -            |        -             |
 
