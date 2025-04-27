@@ -1,7 +1,9 @@
 
-Activity 1 |  
--- | --
-TEAM5 | Functions from User Perspective | Functions from Designer Perspective|--
+Activity 1 
+
+Sl No.| Functions from User Perspective | Functions from Designer Perspective|
+
+--|--|--|
 1 | A box transfer machine is required to transfer the boxes to a required destination. | The machine should operate on a mechanism rather than using conveyor belts.
 2 |   | The number of boxes transferred can be counted.
 3 |   | The boxes have to be transferred to multiple destinations.
