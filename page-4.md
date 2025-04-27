@@ -6,10 +6,12 @@ SL. No. | Subsystem
 2 | Box handling unit
 3 | Indication unit.
 
+Activity   
+--
 
-| Activity          | Machine Initiating Unit | Box Handling Unit | Indication Unit |
 |-------------------|-------------------------|-------------------|-----------------|
 | **Activity 3: Interaction Details** |                         |                   |                 |
+| **Machine Initiating Unit** | Box Handling Unit | Indication Unit |                 |
 | **Spatial**       | TRUE                    |                   |                 |
 | **Data**          | TRUE                    | TRUE              |                 |
 | **Material**      |                         |                   |                 |
