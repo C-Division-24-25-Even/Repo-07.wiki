@@ -18,6 +18,18 @@
 16 | What is the expected cummulative transfer distance and path? | The expected transfer distance is about~ 1m. | - | - | Yes
 17 | Should the boxes transfer machine handle empty boxes? | Yes, it is required to handle empty boxes. | Yes | - | -
 
+Problem Definitions:
+
+
+Problem Definition 1.1: The objective is to design and develop a box transfer machine that is capable of transferring boxes, such that the boxes should be transferred within a short interval of time. The system must be durable, with an expected long-lifespan, and require minimal maintenance throughout its operational life. The machine should be capable of transferring boxes over the given distance. It should be able to handle empty boxes with required care. The machine should operate efficiently on AC power supply ensuring reliable performance without frequent interruptions. The design must focus on efficiency, longetivity and adaptability to meet the necessary operational requirements.
+
+  |   |   |   |  
+Problem Definition 1.2: The objective is to design and develop a box transfer machine that is capable of transferring boxes, such that the boxes should be transferred within a short interval of time. The system must be durable, with an expected long-lifespan, and require minimal maintenance throughout its operational life. The machine should be capable of transferring boxes over the given distance. It should be able to handle empty boxes with required care. The machine should operate efficiently on AC power supply ensuring reliable performance without frequent interruptions. The design must focus on efficiency, longetivity and adaptability to meet the necessary operational requirements. The box transfer machine should be designed within a budget of Rs. 5000, and is to be completed within 2 months. The machine should transfer boxes of dimensions 50mm x 50mm x 50mm, linearly, accounting for varying box weight and size, occupy space of about 1.5ft x 1.5ft x 1.5ft and operate reliably with daily use.
+
+  |   |   |   |  
+Problem Definition 1.3:The objective is to design and develop a box transfer machine that is capable of transferring boxes, such that the boxes should be transferred within a short interval of time. The system must be durable, with an expected long-lifespan, and require minimal maintenance throughout its operational life. The machine should be capable of transferring boxes over the given distance. It should be able to handle empty boxes with required care. The machine should operate efficiently on AC power supply ensuring reliable performance without frequent interruptions. The design must focus on efficiency, longetivity and adaptability to meet the necessary operational requirements. The box transfer machine should be designed within a budget of Rs. 5000, and is to be completed within 2 months. The machine should transfer boxes of dimensions 50mm x 50mm x 50mm, linearly, accounting for varying box weight and size, occupy space of about 1.5ft x 1.5ft x 1.5ft and operate reliably with daily use. The machine should transfer the boxes linearly and feature speed control, box detection, and an emergency stop button for enhanced safety and be scalable for future conveyor integration.
+
+
 <!--EndFragment-->
 </body>
 </html>
