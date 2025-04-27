@@ -13,13 +13,13 @@
 
 
 
-Activity - 3 : Morphological Chart
---
-|Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
-1 | 1. Detect the presence of boxes using sensors. | 1. IR sensor | 2. Ultrasonic Sensor. | 3. Proximity Sensor. | 4.Pressure Sensor.
-2 | 2.Speed Control. | 1. DC Motor speed control | 2. Servo motors | 3. Gear System. | 4. Chain and Sprocket system.
-3 | 3.90-Degree Box Shift | 1.Servo Motors / DC Motors | 2.Directional Diverter / Turntable | 3. Pushers or Transfer Arms | 4. 90 Degree roller conveyer
-4 | 4.Box Counting | 1 . Optical Sensors | 2 . Vision Systems (Cameras) | 3.Weight Sensors (Load Cells) | 4.Laser Sensors
-5 | 5.Power Supply | 1.Uninterruptible Power Supply (UPS) | 2. Generator | 2. DC Supply | 4.AC supply
-6 | 6. Indication | 1.Emergency Stop Botton | 2. Alarm | 3.Incorporate Sensors | 4.Overload protection
+| Serial No. | Subfunctions                           | Means 1                            | Means 2                                | Means 3                        | Means 4                     |
+|------------|----------------------------------------|------------------------------------|----------------------------------------|--------------------------------|-----------------------------|
+| 1          | Detect the presence of boxes using sensors | IR Sensor                          | Ultrasonic Sensor                      | Proximity Sensor               | Pressure Sensor             |
+| 2          | Speed Control                           | DC Motor Speed Control             | Servo Motors                           | Gear System                    | Chain and Sprocket System  |
+| 3          | 90-Degree Box Shift                     | Servo Motors / DC Motors           | Directional Diverter / Turntable       | Pushers or Transfer Arms       | 90-Degree Roller Conveyer  |
+| 4          | Box Counting                            | Optical Sensors                    | Vision Systems (Cameras)               | Weight Sensors (Load Cells)    | Laser Sensors               |
+| 5          | Power Supply                            | Uninterruptible Power Supply (UPS) | Generator                              | DC Supply                      | AC Supply                   |
+| 6          | Indication                              | Emergency Stop Button              | Alarm                                  | Incorporate Sensors            | Overload Protection         |
+
 
