@@ -23,3 +23,7 @@ Cost-Efficiency | 7 | "+" | Datum | "+" | "+" | "--"
 Score(+) |   | 41 | 0 | 23 | 22 | 15
 Score (-) |   | 8 | 0 | 15 | 16 | -30
 Total |   | 33 | 0 | 8 | 6 | -15
+
+Justification for the scores given:
+--
+
