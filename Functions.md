@@ -32,4 +32,4 @@ Activity - 3 : Morphological Chart
 
 Activity - 2 : Function Tree
 --
-![]("D:\EXPLORATION\Screenshot (163).png")
+![Box Transfer Screenshot](images/Screenshot%20(163).png)
