@@ -15,7 +15,7 @@
 
 Activity - 3 : Morphological Chart
 --
-Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
+|Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
 1 | 1. Detect the presence of boxes using sensors. | 1. IR sensor | 2. Ultrasonic Sensor. | 3. Proximity Sensor. | 4.Pressure Sensor.
 2 | 2.Speed Control. | 1. DC Motor speed control | 2. Servo motors | 3. Gear System. | 4. Chain and Sprocket system.
 3 | 3.90-Degree Box Shift | 1.Servo Motors / DC Motors | 2.Directional Diverter / Turntable | 3. Pushers or Transfer Arms | 4. 90 Degree roller conveyer
