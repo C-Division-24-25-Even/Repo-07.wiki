@@ -1,6 +1,6 @@
 Activity 1 
 
---|Sl No. | Functions from User Perspective | Functions from Designer Perspective
+--|Sl No. | Functions from User Perspective | Functions from Designer Perspective|
 
 --|--|--|--
 
