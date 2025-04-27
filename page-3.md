@@ -35,26 +35,27 @@ Justification for the scores given:
 |            | Rate of Box Transfer | -8    | Gearbox provides better speed control than servo motor. |
 |            | Durability           | 12    | Servo motors and load cells are durable. |
 |            | Cost                 | 7     | IR and laser sensors reduce overall cost compared to baseline. |
-
+|------------|----------------------|-------|---------------|
 | **2**      | All Objectives       | 0     | Used as a **reference (datum design)**. |
-
+|------------|----------------------|-------|---------------|
 | **3**      | Safety               | 8     | Sensors ensure safety by detecting early issues and preventing overloads. |
 |            | Ease of Use          | -7    | Multiple sensors make setup and operation more complex. |
 |            | Portability          | 2     | Servo and stepper motors add bulk; harder to move. |
 |            | Rate of Box Transfer | 0     | Same gearbox used, so no difference. |
 |            | Durability           | -12   | Components like gearboxes and springs reduce durability. |
 |            | Cost                 | 7     | Load cells and servo motors are costly but comparable. |
-
+|------------|----------------------|-------|---------------|
 | **4**      | Safety               | 8     | Laser sensors used for enhanced safety. |
 |            | Ease of Use          | 14    | Automation via PLC makes system user-friendly. |
 |            | Portability          | 2     | Gearbox and two sensors reduce portability. |
 |            | Rate of Box Transfer | -8    | Gearbox outperforms linkage system. |
 |            | Durability           | -6    | Gearbox and laser sensors reduce durability. |
 |            | Cost                 | 7     | Proximity sensors cost more than IR sensors. |
-
+|------------|----------------------|-------|---------------|
 | **5**      | Safety               | 8     | Emergency stop buttons add critical safety. |
 |            | Ease of Use          | 14    | Automation via PLC simplifies usage. |
 |            | Portability          | 2     | Servo and two sensors make it less portable. |
 |            | Rate of Box Transfer | -8    | Servo motor less effective than gearbox. |
 |            | Durability           | -6    | IR sensors less durable than ultrasonic. |
 |            | Cost                 | -14   | Cost increased due to solar energy system. |
+|------------|----------------------|-------|---------------|
