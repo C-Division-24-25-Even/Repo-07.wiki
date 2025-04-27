@@ -11,7 +11,7 @@ Activity
 
 **Activity 3: Interaction Details**
 --
-| **Machine Initiating Unit** | **Box Handling Unit** | **Indication Unit** |
+--| **Machine Initiating Unit** | **Box Handling Unit** | **Indication Unit** |
 |-------------------------------------|-----------------------------|-----------------------|---------------------|
 | **Spatial**                         | TRUE                        |                       |                     |
 | **Data**                            | TRUE                        | TRUE                  |                     |
