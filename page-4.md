@@ -9,7 +9,7 @@ SL. No. | Subsystem
 Activity   
 --
 
-|-------------------|-------------------------|-------------------|-----------------|
+
 | **Activity 3: Interaction Details** |                         |                   |                 |
 | **Machine Initiating Unit** | Box Handling Unit | Indication Unit |                 |
 | **Spatial**       | TRUE                    |                   |                 |
