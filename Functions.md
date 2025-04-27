@@ -1,8 +1,7 @@
 Activity - 1 :
 --
 
-Concept Design:
---
+
 
 | Sl No. | Functions from User Perspective | Functions from Designer Perspective |
 |--------|-------------------------------|-------------------------------------|
@@ -26,6 +25,8 @@ Activity - 3 : Morphological Chart
 
 --
 
+Concept Design:
+--
 
 | Serial No. | Subfunctions                           | Concept 1 - KN                          | Concept 2 - SH                            | Concept 3 - KK                            | Concept 4 - JN                                | Concept 5 - SV                        |
 |------------|----------------------------------------|-----------------------------------------|-------------------------------------------|-------------------------------------------|-----------------------------------------------|--------------------------------------|
