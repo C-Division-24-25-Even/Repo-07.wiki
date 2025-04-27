@@ -32,4 +32,5 @@ Activity - 3 : Morphological Chart
 
 Activity - 2 : Function Tree
 --
-![Box Transfer Screenshot](images/Screenshot%20(163).png)
+![Screenshot (163)](https://github.com/user-attachments/assets/4c92b8a6-a75b-436d-9396-03a5068debe3)
+
