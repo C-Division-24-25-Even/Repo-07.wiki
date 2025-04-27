@@ -1,7 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-  | Questions | Answers | Objective | Function | Constraint
+| Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --
 1 | What is your budget for the project? | The budget of the project is approximately Rs. 5000. | - | - | Yes
 2 | What is the timeline for project completion? | The timeline for project completion is about two (2) months. | - | - | Yes
