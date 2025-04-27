@@ -1,4 +1,5 @@
-
+Activity: Assigning Weights to objectives
+--
 Objectives | Weights
 -- | --
 Safety | 8
