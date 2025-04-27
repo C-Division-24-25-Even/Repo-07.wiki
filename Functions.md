@@ -14,7 +14,7 @@ Activity 1
 8 |   | The machine may require to shift the boxes by an angle of 90 degrees during the transfer.
 9 |   | The machine may transfer the boxes vertically on the basis of user requirement.
 10 |   | The number of boxes transferred can be counted.
---|--|--|--
+--|--|--|
 <!--EndFragment-->
 </body>
 </html>
